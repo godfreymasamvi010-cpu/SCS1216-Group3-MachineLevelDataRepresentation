@@ -12,4 +12,4 @@ This log records how AI tools were used during the **SCS 1216** group project (*
 | Member 7 | | | |
 | Member 8 | | | |
 | Member 9 | | | |
-| Member 10-Godfrey Masamvi | Chat GPT || |
+| Member 10-Godfrey Masamvi | Chat GPT |I asked for AI to help me understand the assignment requirements, analyze tasks and navigate github, and also to write professional meeting and software development schedules, prepare commit messages and manage documentation files. | |
