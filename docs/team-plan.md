@@ -16,7 +16,7 @@ The group consists of nine members who will work together to research, plan, dev
 |---|---|---|---|
 | Member 1 | [Full Name] | [Reg Number] | Group leader and coordination |
 | Member 2 | Alicia Thom | N02640626Y | Research question, aim and objectives |
-| Member 3 | [Full Name] | [Reg Number] | Number systems research |
+| Member 3 | Tanaka Harriet Mutero | N02640343M | Number systems research |
 | Member 4 | [Full Name] | [Reg Number] | Two's complement and signed numbers |
 | Member 5 | Sindiso Songo | N02646731T | Finding and analysing transaction datasets |
 | Member 6 | Miriro Sithembiso Kabayadondo | N02640198W | Research on POSB and project justification |
