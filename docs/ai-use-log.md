@@ -12,4 +12,4 @@ This log records how AI tools were used during the **SCS 1216** group project (*
 | Member 7 | | | |
 | Member 8 | | | |
 | Member 9 | | | |
-| Member 10 | | | |
+| Member 10-Godfrey Masamvi | Chat GPT || |
