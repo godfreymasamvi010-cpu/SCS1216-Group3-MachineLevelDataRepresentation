@@ -1,0 +1,16 @@
+Scope of the Project
+
+The project will focus on the representation and manipulation of numerical data at computer level, using financial transaction amounts as practical examples.
+
+The calculator will cover the following areas:
+
+1. Number representation: Demonstrating how decimal numbers are represented in binary, octal and hexadecimal.
+2. Number conversion: Converting values between the four number systems and displaying the steps followed.
+3. Binary arithmetic: Performing addition and subtraction on binary numbers.
+4. Signed number representation: Demonstrating how positive and negative numbers are stored using two's complement.
+5. Overflow detection: Identifying when a calculation produces a result outside the permitted range of the selected number of bits.
+6. Transaction calculations: Representing credits as positive values and debits as negative values to demonstrate financial calculations.
+
+Project Limitations
+
+The project will focus on numerical representation and basic arithmetic. It will not connect to a real POSB banking system, process actual customer accounts or perform live financial transactions.
