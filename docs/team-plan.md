@@ -15,7 +15,7 @@ The group consists of nine members who will work together to research, plan, dev
 | Member | Name | Registration Number | Responsibility |
 |---|---|---|---|
 | Member 1 | Tinashe Zvandasara | N02650916J | Group leader and coordination |
-| Member 2 | Nathalie Kaleso | N02650916J | Introduction and analysis |
+| Member 2 | Nathalie Kaleso | N02641307R | Introduction and analysis |
 | Member 3 | Alicia Thom | N02640626Y | Research question, aim and objectives |
 | Member 4 | Tanaka Harriet Mutero | N02640343M | Number systems research |
 | Member 5 | Nobuhle T Sibanda | N02640972A | Two's complement and signed numbers |
