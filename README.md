@@ -28,7 +28,7 @@ This project aims to develop a develop a number-system and two’s complement ca
 
 1. To implement number-system conversion between decimal, binary, octal and hexadecimal displaying each conversion step to show how computers demonstrate how computers represent numerical data
 2. To perform binary arithmetic and signed number calculations using 2’s complement showing the calculation steps and results for both positive and negative numbers
-3. To detect and demonstrate overflow during calculations and verify whether transaction amounts are within numerical range, using test cases t evaluate the accuracy and reliability of the calculator
+3. To detect and demonstrate overflow during calculations and verify whether transaction amounts are within numerical range, using test cases to evaluate the accuracy and reliability of the calculator
  
  
 
