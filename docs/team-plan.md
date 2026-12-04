@@ -19,7 +19,7 @@ The group consists of nine members who will work together to research, plan, dev
 | Member 3 | [Full Name] | [Reg Number] | Number systems research |
 | Member 4 | [Full Name] | [Reg Number] | Two's complement and signed numbers |
 | Member 5 | [Full Name] | [Reg Number] | Finding and analysing transaction datasets |
-| Member 6 | [Full Name] | [Reg Number] | Research on POSB and project justification |
+| Member 6 | Miriro Sithembiso Kabayadondo | N02640198W | Research on POSB and project justification |
 | Member 7 | [Full Name] | [Reg Number] | Software design and development plan |
 | Member 8 | [Full Name] | [Reg Number] | Testing and manual calculations |
 | Member 9 | Godfrey Masamvi | N02639921Y | GitHub management and documentation |
