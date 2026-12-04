@@ -3,7 +3,7 @@ This log records how AI tools were used during the **SCS 1216** group project (*
 
 | Team Member | AI Tool | What Was Asked | What Was Changed / Checked |
 | :--- | :--- | :--- | :--- |
-| Member 1 | | | |
+| Member 1 Tinashe Zvandasara|Claude AI | used to alphabetise References | I used to to sort the references Alphabetically |
 | Member 2 Alicia Thom | Chat Gpt and Claude AI |they acted as research and academic assistances helping me to develop a suitable research question and formulate the aim and measurable objectives |I reviewed the assignment topic on machine-level data representation,helped formulate a humanised research question relating to POSB and accurate financial transactions and then l developed one project aim and three measurable objectives. |
 | Member 3-Tanaka Harriet Mutero | Claude Ai |Asked for explanations of the assignment requirements, number systems research and GitHub commits | I checked the explanations against the lecturer's assignment brief, particularly the GitHub contribution requirements. i reviewed and corrected my research notes, verified examples and sources and ensured my contribution reflects my own understanding before committing it.|
 | Member 4 | | | |
