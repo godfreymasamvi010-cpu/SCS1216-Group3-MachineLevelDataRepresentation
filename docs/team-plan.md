@@ -27,39 +27,44 @@ The group consists of nine members who will work together to research, plan, dev
 
 ## 2. Meeting Schedule
 
-The group will hold regular meetings to discuss progress, assign tasks, solve challenges and review completed work.
+The group will hold regular meetings to discuss project progress, share ideas, identify challenges and ensure that all members are contributing effectively towards the successful completion of the Every Cent Must Fit software project.
 
-- **Meeting frequency:** Once per week.
-- **Meeting platform:** Physical meetings and WhatsApp discussions.
-- **Meeting day:** [Insert agreed day].
-- **Meeting time:** [Insert agreed time].
-- **Meeting coordinator:** Group leader.
+Meetings will be organised as follows:
 
-Additional meetings will be arranged when necessary.
+Meeting	Frequency	Purpose
+Planning meetings	Once a week	Discuss tasks, assign responsibilities and plan upcoming activities.
+Progress meetings	Twice a week	Review completed work and discuss challenges faced by members.
+Review meetings	Once a week	Evaluate the group’s progress and check whether project objectives are being achieved.
+Emergency meetings	When necessary	Address urgent problems or important project decisions.
 
-## 3. Meeting Minutes
+Communication Methods
 
-Minutes will be recorded for every formal group meeting.
+The group will use WhatsApp for daily communication, sharing updates and discussing challenges. Face-to-face or online meetings will be arranged when detailed discussions and demonstrations are required.
 
-Each meeting record will include:
-- Date and time of the meeting.
-- Members who attended.
-- Issues discussed.
-- Decisions made.
-- Tasks assigned to members.
-- Deadlines for completing tasks.
+Meeting Records
 
-## 4. Communication and Progress Monitoring
+Important discussions, decisions, attendance and assigned tasks will be documented in meeting minutes. These records will be stored in the project’s GitHub docs folder to ensure accountability and easy access for all members.
 
-WhatsApp will be used for daily communication and sharing updates.
+## 3. Software Development schedule
 
-GitHub will be used to store project documentation, research notes and project files.
+The development of the Every Cent Must Fit software will follow a structured process to ensure that all required features are implemented, tested and integrated successfully.
 
-Members will provide progress updates during meetings. The group leader will monitor assigned tasks and ensure that deadlines are followed.
+The proposed development stages are:
 
-## 5. Individual Contributions
+Stage	Activities
+1. Requirements Analysis	--Identify the system requirements and understand the objectives of the POSB calculator project.
+2. System Design	--Plan the software structure, user interface and calculations required by the system.
+3. User Interface Development	--Create the calculator interface and organise its components.
+4. Core Implementation	--Develop the required number-system conversion and calculation functionalities.
+5. Two’s Complement Implementation	--Implement the required two’s complement operations and related calculations.
+6. Testing and Debugging	--Test the different functionalities, identify errors and correct them.
+7. Integration	--Combine the individual contributions into one working software system.
+8. Final Review and Documentation	 --Review the completed system, prepare project documentation and ensure that all requirements have been addressed.
 
-Every group member is expected to contribute to the project and make at least one meaningful commit to the group's GitHub repository using their own GitHub account.
+Progress Monitoring
 
-All members are responsible for understanding the project and being able to explain their contributions.
+Each group member will be responsible for completing their assigned tasks within the agreed timeframes. Progress will be monitored during group meetings, and members will regularly update the team on their contributions.
 
+GitHub will be used to manage project files, track changes and record individual contributions through commits.
+
+The group will review the development process regularly to ensure that the project remains organised and progresses towards successful completion.
