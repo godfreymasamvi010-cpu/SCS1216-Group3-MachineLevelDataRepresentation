@@ -1,6 +1,9 @@
 # SCS1216-Group3-MachineLevelDataRepresentation
 Group 3 - Every Cent Must Fit.
 
+Research question 
+How can POSB use different number systems and binary calculations to make sure that money is represented accurately, transactions are processed correctly and calculation errors such as overflow are avoided?
+
 AIM
 This project aims to develop a develop a number-system and two’s complement calculator that demonstrates number conversions, performs binary arithmetic, detects overflow and checks whether financial transactions amounts can be accurately represented by a computer.
  
