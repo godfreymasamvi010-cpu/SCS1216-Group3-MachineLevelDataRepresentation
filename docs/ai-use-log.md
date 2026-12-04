@@ -1,0 +1,15 @@
+## AI Use Log
+This log records how AI tools were used during the **SCS 1216** group project (**Group 3 — Every Cent Must Fit**), including the tool used, what was asked, and what was verified, edited, or changed by group members. 
+
+| Team Member | AI Tool | What Was Asked | What Was Changed / Checked |
+| :--- | :--- | :--- | :--- |
+| Member 1 | | | |
+| Member 2 | | | |
+| Member 3 | | | |
+| Member 4 | | | |
+| Member 5 - Sindiso Songo | Gemini | Asked for guidance on reliable public data platforms and search strategies for finding 2021+ financial transaction datasets | Independently searched public data platforms, evaluated and selected the three datasets, verified all 2021+ publication dates and source links and structured the comparison notes. |
+| Member 6 | | | |
+| Member 7 | | | |
+| Member 8 | | | |
+| Member 9 | | | |
+| Member 10 | | | |
