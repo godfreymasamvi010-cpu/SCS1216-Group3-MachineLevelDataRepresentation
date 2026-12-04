@@ -1,0 +1,33 @@
+Data Plan
+​Dataset and link: Bank Transactions Dataset (MoneyData), V1 (Robert Laramee), hosted on Mendeley Data: https://data.mendeley.com/datasets/dnxtg6n4rv/1 (DOI: 10.17632/dnxtg6n4rv.1).
+​Year and licence: Published 14 January 2026 (meets the 2021+ requirement) under a CC BY 4.0 open licence.
+​Columns we will use (and privacy): We will use four core columns—Transaction date, Transaction type, Debit/Credit amount, and Account balance—and drop Transaction Description and any non-essential fields so no personal or merchant-identifying text is processed.
+​Handling credits and debits: Each transaction amount is converted into whole integer cents. Credits are treated as positive signed integers (+) and debits as negative signed integers (-) encoded in two’s complement.
+​Provenance (where it came from): Collected and curated by University of Nottingham researchers from anonymised, real UK retail bank statements covering seven years of activity (over 6,500 entries starting from July 2015). 
+​Why it fits and why we chose it: Because POSB is a retail savings bank, MoneyData’s real deposit, withdrawal, and running-balance records directly support testing number-system conversions, two’s complement arithmetic, and 8-, 16-, and 32-bit overflow. We chose it over the other two datasets we evaluated: Transaction Records Dataset from a Digital Payment System (Zenodo, 2025) captures e-wallet payment logs rather than retail bank statements with running balances, and A Production-Collected Online Banking Fraud Detection Dataset (Zenodo, 2026) is heavily focused on fraud-monitoring telemetry rather than everyday retail ledger updates.
+​Honest statement on limits: The dataset originates from UK retail bank accounts, so it stands in for general retail banking mechanics only. It cannot tell us about Zimbabwean currencies (USD/ZiG), POSB’s specific fee structures, or local Zimbabwean transaction patterns.
+​Small slice for hand-checking: We will extract a 20-row slice from MoneyData covering small credits and debits that fit within 8 bits (-128 to +127 cents), medium amounts that overflow 8 bits but fit within 16 bits (-32,768 to +32,767 cents), boundary values, and larger amounts requiring 32 bits.  
+
+Build Plan
+​What we will build: Every Cent Must Fit, a software only number-system and two’s complement calculator that processes retail banking transactions in integer cents, shows every conversion and arithmetic step, detects overflow, and identifies the smallest safe bit width for POSB-style balances.
+​Free tools and environment: Python 3 (standard library plus pandas for reading CSV files) and Streamlit for the interactive web interface, with version control on GitHub. Everything runs locally on a standard student laptop with no paid services and no admin rights. If we deploy the app online, we will use Streamlit Community Cloud (free tier: 1 GB RAM limit; apps sleep after periods of inactivity).
+​Core modules:
+​1. Data loader: Reads the MoneyData CSV, drops unnecessary columns, converts transaction amounts into whole cents, and assigns positive signs (+) to credits and negative signs (-) to debits.
+​2. Number-system converter: Converts each cent amount between decimal, binary, octal, and hexadecimal while displaying intermediate steps (repeated division remainders, place-value expansions, and 3-bit/4-bit groupings).
+​3. Two’s complement and binary arithmetic engine: Encodes signed amounts at 8-bit, 16-bit, and 32-bit widths (inverting bits and adding 1 for negative debits) and performs step-by-step binary addition to update running balances, printing every carry and borrow.
+​4. Overflow detector and bit-width checker: Flags overflow whenever a transaction or running balance falls outside [-2^{n-1},\, 2^{n-1}-1] (or when adding two same-sign operands produces an opposite-sign result) and reports the smallest safe size (8, 16, or 32 bits).
+​Outputs produced: An interactive step-by-step breakdown for individual transactions, a summary table of overflow counts across 8-, 16-, and 32-bit widths, and an exportable CSV/plain-text report.
+
+Testing, risks and Plan B
+Test Plan
+To prove that Every cent must fit , we will test it against our own hand-worked calculations using a small sample of real data:
+Picking a small test slice: We  took15 to 20 real transactions from our chosen Bank Transactions Dataset (MoneyData). This   includes small deposits (credits), withdrawals (debits), and larger amounts that are too big for 8-bit (-128 to 127 cents) and 16-bit (-32,768 to 32,767 cents) storage.
+Working it out by hand : Before trusting the program, as a group we solved 15 to 20 transactions by hand on paper. For each amount (converted to cents), we wrote out the decimal, binary, octal, and hexadecimal values and two's complement for negative debits, did the binary addition, and marked where overflow happened.
+Checking the tool: We  ran the exact same 15 to 20 transactions through our calculator and compared every step i.e the conversions, carries, borrows, and overflow warnings against our hand-worked answers.
+What counts as success: Our project succeeds if every single hand-checked test case matches the calculator's output, and the tool correctly flags every overflow and names the smallest safe bit size (8, 16, or 32 bits) for each transaction.
+Limits of Our Tool and Data
+• Foreign data: Because our dataset comes from UK retail bank accounts, it stands in for general retail banking and cannot show Zimbabwean currency values, local fees, or exact POSB customer habits.
+• Scope of the tool: Our calculator works with whole cents to clearly show how computers handle signed numbers and overflow. It is a learning tool, not a full banking system, so it does not handle things like interest calculations, live accounts, or database security.
+ Biggest Risk and Plan B
+• Biggest risk: Trying to build a polished visual interface that prints every single conversion step, carry, and borrow for thousands of rows could take too much time or cause bugs right before the deadline.
+• Plan B (Lower-Tech Fallback): If the full interactive interface becomes too hard to finish on time, we will switch to a simple command-line Python script. It will read our 20-row CSV file, run all the number-system conversions, two's complement math, and 8/16/32-bit overflow checks, and save the step-by-step results into a plain text or CSV report. This lower-tech version still proves all the same computer architecture concepts and matches our hand-checks without wasting time on screen design.
