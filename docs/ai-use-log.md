@@ -8,7 +8,7 @@ This log records how AI tools were used during the **SCS 1216** group project (*
 | Member 3-Tanaka Harriet Mutero | Claude Ai |Asked for explanations of the assignment requirements, number systems research and GitHub commits | I checked the explanations against the lecturer's assignment brief, particularly the GitHub contribution requirements. i reviewed and corrected my research notes, verified examples and sources and ensured my contribution reflects my own understanding before committing it.|
 | Member 4 | | | |
 | Member 5 - Sindiso Songo | Gemini | Asked for guidance on reliable public data platforms and search strategies for finding 2021+ financial transaction datasets | Independently searched public data platforms, evaluated and selected the three datasets, verified all 2021+ publication dates and source links and structured the comparison notes. |
-| Member 6 | | | |
+| Member 6-Miriro S Kabayadondo |ChatGpt | helped to develop the problem justification by explaining why correct data representation is important in banking, in particular when processing deposits, withdrawals and financial transactions. It helped me connect the concepts of binary arithmetic, number systems, signed numbers, two's complement and overflow detection to the operations of POSB | It also helped me structure the justification and identify a credible public source |
 | Member 7 | | | |
 | Member 8 | | | |
 | Member 9 | | | |
