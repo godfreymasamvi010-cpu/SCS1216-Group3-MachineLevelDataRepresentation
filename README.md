@@ -1,7 +1,7 @@
 # SCS1216-Group3-MachineLevelDataRepresentation
 Group 3 - Every Cent Must Fit.
 
-Research question 
+Research Question 
 How can POSB use different number systems and binary calculations to make sure that money is represented accurately, transactions are processed correctly and calculation errors such as overflow are avoided?
 
 AIM
