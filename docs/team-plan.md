@@ -15,15 +15,14 @@ The group consists of nine members who will work together to research, plan, dev
 | Member | Name | Registration Number | Responsibility |
 |---|---|---|---|
 | Member 1 | Tinashe Zvandasara | N02650916J | Group leader and coordination |
-| Member 2 | Nathalie Kaleso | N02641307R | Introduction |
-| Member 3 | Alicia Thom | N02640626Y | Research question, aim and objectives |
-| Member 4 | Tanaka Harriet Mutero | N02640343M | Number systems research |
-| Member 5 | [Full Name] | [Reg Number] | Two's complement and signed numbers |
-| Member 6 | Sindiso Songo | N02646731T | Finding and analysing transaction datasets |
-| Member 7 | Miriro Sithembiso Kabayadondo | N02640198W | Research on POSB and project justification |
-| Member 8 | Dyllan Fengu | N02640227P  | Software design and development plan |
-| Member 9 | RR | VV| Testing and manual calculations |
-| Member 10 | Godfrey Masamvi | N02639921Y | GitHub management and documentation |
+| Member 2 | Alicia Thom | N02640626Y | Research question, aim and objectives |
+| Member 3 | Tanaka Harriet Mutero | N02640343M | Number systems research |
+| Member 4 | Nathalie Kaleso | N02641307R | Two's complement and signed numbers |
+| Member 5 | Sindiso Songo | N02646731T | Finding and analysing transaction datasets |
+| Member 6 | Miriro Sithembiso Kabayadondo | N02640198W | Research on POSB and project justification |
+| Member 7 | Dyllan Fengu | N02640227P  | Software design and development plan |
+| Member 8 | Mark M Tinarwo | N02646700N  | Testing and manual calculations |
+| Member 9 | Godfrey Masamvi | N02639921Y | GitHub management and documentation |
 
 ## 2. Meeting Schedule
 
