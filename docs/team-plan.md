@@ -14,7 +14,7 @@ The group consists of nine members who will work together to research, plan, dev
 
 | Member | Name | Registration Number | Responsibility |
 |---|---|---|---|
-| Member 1 | [Full Name] | [Reg Number] | Group leader and coordination |
+| Member 1 | Tinashe Zvandasara | N02650916J | Group leader and coordination |
 | Member 2 | Alicia Thom | N02640626Y | Research question, aim and objectives |
 | Member 3 | Tanaka Harriet Mutero | N02640343M | Number systems research |
 | Member 4 | [Full Name] | [Reg Number] | Two's complement and signed numbers |
