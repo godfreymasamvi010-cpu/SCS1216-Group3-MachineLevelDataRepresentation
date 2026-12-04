@@ -20,8 +20,8 @@ The group consists of nine members who will work together to research, plan, dev
 | Member 4 | [Full Name] | [Reg Number] | Two's complement and signed numbers |
 | Member 5 | [Full Name] | [Reg Number] | Finding and analysing transaction datasets |
 | Member 6 | Miriro Sithembiso Kabayadondo | N02640198W | Research on POSB and project justification |
-| Member 7 | [Full Name] | [Reg Number] | Software design and development plan |
-| Member 8 | [Full Name] | [Reg Number] | Testing and manual calculations |
+| Member 7 | Dyllan Fengu | N02640227P  | Software design and development plan |
+| Member 8 | RR | VV| Testing and manual calculations |
 | Member 9 | Godfrey Masamvi | N02639921Y | GitHub management and documentation |
 | Member 10 | [Full Name] | [Reg Number] | GitHub management and documentaton |
 
