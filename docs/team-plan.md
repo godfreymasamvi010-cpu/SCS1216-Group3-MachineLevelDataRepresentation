@@ -23,7 +23,7 @@ The group consists of nine members who will work together to research, plan, dev
 | Member 7 | [Full Name] | [Reg Number] | Software design and development plan |
 | Member 8 | [Full Name] | [Reg Number] | Testing and manual calculations |
 | Member 9 | Godfrey Masamvi | N02639921Y | GitHub management and documentation |
-| Member 10 | [Full Name] | [Reg Number] | GitHub management and documentation |
+| Member 10 | [Full Name] | [Reg Number] | GitHub management and documentaton |
 
 ## 2. Meeting Schedule
 
